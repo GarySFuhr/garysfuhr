@@ -1,6 +1,11 @@
 header, nav, main, footer { display: block; }
-body { background-color: #320000;
-       font-family: "Palatino Linotype", Palatino, serif;
+body {
+    background-color: #320000;
+    background-image: url(images/autumn-vine-left.png), url (images/autumn-vine-right.png);
+    background-repeat: repeat-y, repeat-y;
+    background-position: left top, right top;
+    background-size: 170px auto, 170px auto;
+    font-family: "Palatino Linotype", Palatino, serif;
 }
 
 #intro {
