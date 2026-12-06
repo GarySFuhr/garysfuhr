@@ -1,7 +1,9 @@
 header, nav, main, footer { display: block; }
 body {
     background-color: #320000;
-    background-image: url(images/autumn-vine-left.png), url (images/autumn-vine-right.png);
+    background-image:
+        url("../images/autumn-vine-left.png"),
+        url("../images/autumn-vine-right.png");
     background-repeat: repeat-y, repeat-y;
     background-position: left top, right top;
     background-size: 170px auto, 170px auto;
@@ -93,7 +95,7 @@ h1 { background-image: url(images/logo.gif);
 }
 
         
-}
+
 nav { padding-top: 10px;
       width: 100%; 
 }
@@ -847,4 +849,30 @@ img {
         padding: 15px;
     }
 
+}
+/* LANTERN FESTIVAL COUNTDOWN */
+
+.countdown-badge {
+    max-width: 300px;
+    margin: 14px auto 0;
+    padding: 8px 12px;
+    background-color: #10152E;
+    border: 1px solid #b99a59;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(185, 154, 89, 0.35);
+}
+
+.countdown-label {
+    font-family: Georgia, serif;
+    font-size: 12px;
+    color: #d4af62;
+}
+
+.countdown-time {
+    font-family: Georgia, serif;
+    font-size: 17px;
+    font-weight: bold;
+    color: #e4c477;
+    margin-top: 2px;
 }
