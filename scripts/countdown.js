@@ -6,7 +6,7 @@ function updateCountdown() {
     const timer = document.getElementById("timer");
 
     if (difference <= 0) {
-        timer.textContent = "The day has arrived!";
+        timer.textContent = "The Rebirth Festival has begun!";
         return;
     }
 
