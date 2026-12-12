@@ -876,3 +876,21 @@ img {
     color: #e4c477;
     margin-top: 2px;
 }
+
+/* Sets the maps size*/
+
+#map {
+    width: 90%;
+    max-width: 700px;
+    height: 350px;
+    border: 2px solid #b99a59;
+    border-radius: 8px;
+    margin: 25px auto;
+}
+
+@media (max-width: 600px) {
+    #map {
+        width: 95%;
+        height: 280px;
+    }
+}
